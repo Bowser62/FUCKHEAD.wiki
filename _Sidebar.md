@@ -1,3 +1,3 @@
 Please Report Bugs!
 <br>
-This is a fun project, **don't take offense**.
+This is a project, **don't take offense**.
